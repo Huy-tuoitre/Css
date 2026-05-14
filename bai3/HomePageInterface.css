@@ -1,0 +1,51 @@
+.home {
+    border: 1px solid black;
+    width: 1500px;
+    height: 680px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 40px;
+    background-color: green;
+    h1 {
+        color : yellow;
+    }
+    #name {
+        color: silver;
+    }
+}
+.mucluc {
+    position: absolute;
+    bottom: 50px;
+    left: 90px;
+    text-align: left;
+    font-size: 25px;
+}
+#home_image {
+    position: absolute;
+    bottom: 50px;
+    right: 90px;
+    height: 350px;
+    width : 350px;
+    border-radius: 30px;
+}
+span {
+    color: red;
+}
+#chapter1 {
+    border: 1px solid black;
+    width: 1500px;
+    height: 680px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 40px;
+    background-color: #23c723;
+}
+#chapter2 {
+    border: 1px solid black;
+    width: 1500px;
+    height: 680px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 40px;
+    background-color: #4c9a4c;
+}
